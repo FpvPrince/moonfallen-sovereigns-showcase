@@ -4,7 +4,7 @@
 
 [▶ Смотреть трейлер / Watch trailer](https://fpvprince.github.io/FpvPrince/) · 57 s · 1080p
 
-**Godot · В разработке · In development** &nbsp; / &nbsp; Codex + Claude
+**Godot · В разработке · In development**
 
 <p align="center"><a href="https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4">Скачать оригинал / Download original</a> · MP4 · 91 MB</p>
 
