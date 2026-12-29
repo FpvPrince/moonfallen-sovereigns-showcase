@@ -1,3 +1,5 @@
+<p align="center"><img src="assets/axiom-rite.svg" width="100%" alt="AXIOM RITE / MOONFALLEN · Sovereigns"></p>
+
 [← ISHARADJA](https://github.com/FpvPrince) &nbsp; · &nbsp; [Другая игра / Next game](https://github.com/FpvPrince/fpv-game-showcase)
 
 <p align="center"><a href="https://fpvprince.github.io/FpvPrince/"><picture><source media="(prefers-color-scheme: light)" srcset="cover-light.svg"><img src="cover.svg" width="100%" alt="MOONFALLEN · Sovereigns"></picture></a></p>
@@ -48,3 +50,7 @@ The trailer uses an original score and additional combat effects.
 ### Бой на палубе · Deck combat
 
 ![Бой на палубе · Deck combat](3.jpg)
+
+---
+
+<p align="center"><a href="https://github.com/FpvPrince">ISHARADJA</a> &nbsp; / &nbsp; <a href="https://datadiver-ru.github.io/">AXIOM RITE</a> &nbsp; / &nbsp; <a href="mailto:isharadja69@gmail.com">isharadja69@gmail.com</a></p>
