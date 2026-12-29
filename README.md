@@ -1,10 +1,12 @@
 [← ISHARADJA](https://github.com/FpvPrince) &nbsp; · &nbsp; [Другая игра / Next game](https://github.com/FpvPrince/fpv-game-showcase)
 
-<p align="center"><picture><source media="(prefers-color-scheme: light)" srcset="cover-light.svg"><img src="cover.svg" width="100%" alt="MOONFALLEN · Sovereigns"></picture></p>
+<p align="center"><a href="https://fpvprince.github.io/FpvPrince/"><picture><source media="(prefers-color-scheme: light)" srcset="cover-light.svg"><img src="cover.svg" width="100%" alt="MOONFALLEN · Sovereigns"></picture></a></p>
+
+[▶ Смотреть трейлер / Watch trailer](https://fpvprince.github.io/FpvPrince/) · 57 s · 1080p
 
 **Godot · В разработке · In development** &nbsp; / &nbsp; Codex + Claude
 
-<p align="center"><a href="https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4"><b>Скачать трейлер / Download trailer</b></a> · 1080p · 57 s · MP4 · 91 MB</p>
+<p align="center"><a href="https://github.com/FpvPrince/FpvPrince/releases/download/moonfallen-trailer-0.42/MOONFALLEN-Sovereigns-0.42-Cinematic.mp4">Скачать оригинал / Download original</a> · MP4 · 91 MB</p>
 
 В порту вы управляете городом. В море командуете отрядом. Когда корабли сходятся бортами, камера опускается за плечо бойца, и сражение продолжается на палубе.
 
